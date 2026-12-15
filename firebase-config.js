@@ -1,10 +1,10 @@
-// Paste the config from Firebase Console > Project settings > Your apps > Web app.
-// These values identify your Firebase project; NEVER put a service-account private key here.
+
+// MY DIARY Firebase Configuration
 window.MY_DIARY_FIREBASE_CONFIG = {
-  apiKey: "PASTE_API_KEY_HERE",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.appspot.com",
-  messagingSenderId: "PASTE_MESSAGING_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyA9d4M_lewWdK8hBy4jjmR7Nv_8R_Ea754",
+  authDomain: "my-diary-11bd2.firebaseapp.com",
+  projectId: "my-diary-11bd2",
+  storageBucket: "my-diary-11bd2.firebasestorage.app",
+  messagingSenderId: "533677338349",
+  appId: "1:533677338349:web:02a7172e7f91aa5bac26e4"
 };
